@@ -232891,6 +232891,8 @@ objectid,element,dimensiontype,dimension,unitname
 231976,overall,width,194.3000000000,centimeters
 231980,image,height,50.8001016002,centimeters
 231980,image,width,149.8602997206,centimeters
+231981,image,height,28.2575565151,centimeters
+231981,image,width,35.5600711201,centimeters
 231982,image,height,50.8001016002,centimeters
 231982,image,width,64.7701295403,centimeters
 231984,image,height,30.8000000000,centimeters
@@ -233884,9 +233886,15 @@ objectid,element,dimensiontype,dimension,unitname
 234372,overall,depth,6.9850139700,centimeters
 234372,overall,height,76.2001524003,centimeters
 234372,overall,width,60.9601219202,centimeters
+234396,image,height,73.6601473203,centimeters
+234396,image,width,59.0551181102,centimeters
+234398,image,height,55.8801117602,centimeters
+234398,image,width,74.9301498603,centimeters
 234427,overall,depth,10.1600203200,centimeters
 234427,overall,height,53.3401066802,centimeters
 234427,overall,width,345.4406908814,centimeters
+234440,image,height,40.6400812802,centimeters
+234440,image,width,50.8001016002,centimeters
 234548,overall,height,156.2103124206,centimeters
 234548,overall,width,74.2951485903,centimeters
 234646,overall,height,58.5000000000,centimeters
@@ -235045,5 +235053,5 @@ objectid,element,dimensiontype,dimension,unitname
 235424,page size,width,14.0000000000,centimeters
 235425,page size,height,8.7000000000,centimeters
 235425,page size,width,14.0000000000,centimeters
-235426,page size,height,11.0000000000,centimeters
-235426,page size,width,17.5000000000,centimeters
+235426,sheet,height,14.0000000000,centimeters
+235426,sheet,width,11.0000000000,centimeters
