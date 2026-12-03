@@ -12340,7 +12340,7 @@ altnameid,constituentid,lastname,displayname,forwarddisplayname,nametype
 21717,21724,Jacobi,"Jacobi, Lotte",Lotte Jacobi,Preferred Name
 21718,21725,Ulmann,"Ulmann, Doris",Doris Ulmann,Preferred Name
 21720,21727,Prout,"Prout, Victor Albert",Victor Albert Prout,Preferred Name
-21721,21728,Vanderryn,"Vanderryn, Jack",Jack Vanderryn,Preferred Name
+21721,21728,Vanderryn,"Vanderryn, Jack",Jack Vanderryn,Spouse
 21736,21743,Schnabel,"Schnabel, Julian",Julian Schnabel,Preferred Name
 21737,21744,Cramer,"Cramer, Douglas S.",Douglas S. Cramer,Preferred Name
 21738,21745,Zhitomirsky,"Zhitomirsky, Alexander",Alexander Zhitomirsky,Preferred Name
@@ -17260,7 +17260,7 @@ altnameid,constituentid,lastname,displayname,forwarddisplayname,nametype
 30495,30502,Petrucci,"Petrucci, Carlo",Carlo Petrucci,Preferred Name
 30496,30503,,Donald Young Gallery,Donald Young Gallery,Preferred Name
 30504,30511,Doig,"Doig, Peter",Peter Doig,Preferred Name
-30505,30512,Napangardi,"Napangardi, Dorothy",Dorothy Napangardi,Preferred Name
+30505,30512,Napangardi,"Napangardi, Dorothy Robinson",Dorothy Robinson Napangardi,Preferred Name
 30506,30513,Bauknecht,"Bauknecht, Phillip",Phillip Bauknecht,Preferred Name
 30507,30514,Greenberg,"Greenberg, Joyce",Joyce Greenberg,Preferred Name
 30510,30517,Owens,"Owens, Laura",Laura Owens,Preferred Name
@@ -26977,7 +26977,6 @@ altnameid,constituentid,lastname,displayname,forwarddisplayname,nametype
 49547,42756,Matthews,"Matthews, Thomas",Thomas Matthews,Preferred Name
 49550,42759,,Lurhing Augustine Gallery,Lurhing Augustine Gallery,Preferred Name
 49551,42760,Von Salzen,"Von Salzen, Eric .",Eric Von Salzen,Preferred Name
-49555,42764,Vanderryn,"Vanderryn, Jack and Margrit",Jack and Margrit Vanderryn,Preferred Name
 49556,42765,Dail,"Dail, Catherine",Catherine Dail,Preferred Name
 49557,42766,Crystal,"Crystal, Stephen",Stephen Crystal,Preferred Name
 49559,42768,Kayafas,"Kayafas, Peter",Peter Kayafas,Preferred Name
@@ -35350,3 +35349,4 @@ altnameid,constituentid,lastname,displayname,forwarddisplayname,nametype
 64905,55142,,Rodwell & Martin,Rodwell & Martin,Preferred Name
 64906,55143,,Ala Story,Ala Story,Preferred Name
 64907,55143,Heyszl von Heyszenau,"Heyszl von Heyszenau, Emilie Anna Maria",Emilie Anna Maria Heyszl von Heyszenau,Maiden Name
+64919,21728,,Jack and Margrit Vanderryn,Jack and Margrit Vanderryn,Preferred Name

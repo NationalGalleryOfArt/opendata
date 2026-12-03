@@ -12347,7 +12347,7 @@ constituentid,uuid,ulanid,preferreddisplayname,forwarddisplayname,lastname,displ
 21724,ecd7b5be-9543-4799-a443-9797a60d367f,500032009,"Jacobi, Lotte",Lotte Jacobi,Jacobi,"American, born Germany, 1896 - 1990",1,1896,1990,1876 to 1900,American,American,individual,Q70006
 21725,fa58b2e1-0542-4ffe-b02c-159a5d7f5256,500027093,"Ulmann, Doris",Doris Ulmann,Ulmann,"American, 1882 - 1934",1,1882,1934,1876 to 1900,American,American,individual,Q388471
 21727,d6846f3a-3be1-424a-8e8e-0b2ce8c1592a,500040772,"Prout, Victor Albert",Victor Albert Prout,Prout,"British, 1835 - 1877",1,1835,1877,1826 to 1850,British,British,individual,Q55823808
-21728,5997ff1b-2208-422a-8304-c58fb20a1af4,,"Vanderryn, Jack",Jack Vanderryn,Vanderryn,,0,,,,,Other,individual,
+21728,5997ff1b-2208-422a-8304-c58fb20a1af4,,Jack and Margrit Vanderryn,Jack and Margrit Vanderryn,,,0,,,,,Other,individual,
 21743,28ab6b37-35fe-4fad-8ec4-68f0efb4c2b2,500020477,"Schnabel, Julian",Julian Schnabel,Schnabel,"American, born 1951",1,1951,,1951 to 1975,American,American,individual,Q345379
 21744,c30c01c9-0947-4aba-8bb6-8262e697bf11,,"Cramer, Douglas S.",Douglas S. Cramer,Cramer,,0,,,,,Other,individual,
 21745,b1dc4572-4189-4b7d-8444-683590d8a5ee,500340387,"Zhitomirsky, Alexander",Alexander Zhitomirsky,Zhitomirsky,"Russian, 1907 - 1993",1,1907,1993,1901 to 1925,Russian,Russian,individual,Q28464559
@@ -17272,7 +17272,7 @@ constituentid,uuid,ulanid,preferreddisplayname,forwarddisplayname,lastname,displ
 30502,c9149e9a-9c74-4199-a619-048ff292c24c,,"Petrucci, Carlo",Carlo Petrucci,Petrucci,"Italian, active late 18th century",1,1750,1800,1726 to 1750,Italian,Italian,individual,
 30503,53119a68-8df2-47db-93f2-7f0b2b3b723f,,Donald Young Gallery,Donald Young Gallery,,,0,,,,,Other,corporate,
 30511,650a5fbc-528c-481b-b8dd-c69ecfb3d28c,500094247,"Doig, Peter",Peter Doig,Doig,"Scottish, born 1959",1,1959,,1951 to 1975,Scottish,Scottish,individual,Q1281272
-30512,00570cfb-95f8-4fe1-a545-52458552faa2,500489351,"Napangardi, Dorothy",Dorothy Napangardi,Napangardi,"Australian, 1950 - 2013",1,1950,2013,1926 to 1950,Australian,Other,individual,Q5298564
+30512,00570cfb-95f8-4fe1-a545-52458552faa2,500489351,"Napangardi, Dorothy Robinson",Dorothy Robinson Napangardi,Napangardi,"Aboriginal Australian (Warlpiri), 1950 - 2013",1,1950,2013,1926 to 1950,Australian,Other,individual,Q5298564
 30513,9dd77b4c-5801-400c-a264-78c6beda59d5,,"Bauknecht, Phillip",Phillip Bauknecht,Bauknecht,"German, 1884 - 1933",1,1884,1933,1876 to 1900,German,German,individual,
 30514,ddb65da3-492e-49d4-9257-dbbbe9e433ae,,"Greenberg, Joyce",Joyce Greenberg,Greenberg,,0,,,,,Other,individual,
 30517,d12d21db-160f-4231-a2d4-5a9546b0f2c2,500197259,"Owens, Laura",Laura Owens,Owens,"American, born 1970",1,1970,,1951 to 1975,American,American,individual,Q6499289
@@ -22001,7 +22001,6 @@ constituentid,uuid,ulanid,preferreddisplayname,forwarddisplayname,lastname,displ
 42756,bcaacfad-4bf8-4db1-84a4-8dcc58c554a7,,"Matthews, Thomas",Thomas Matthews,Matthews,,0,,,,,Other,individual,
 42759,baae6d54-6147-4cc8-8a22-5f5115d57b7a,,Lurhing Augustine Gallery,Lurhing Augustine Gallery,,,0,,,,,Other,corporate,
 42760,e7efdbbe-521e-47d0-ac29-1cc1e4f6af50,,"Von Salzen, Eric .",Eric Von Salzen,Von Salzen,,0,,,,American,American,individual,
-42764,5b3324b8-9856-4983-9708-4ca1b5bc5ca7,,"Vanderryn, Jack and Margrit",Jack and Margrit Vanderryn,Vanderryn,,0,,,,,Other,couple,
 42765,908ee967-363a-485f-9c64-bfdf59ac008c,,"Dail, Catherine",Catherine Dail,Dail,,0,,,,,Other,individual,
 42766,c78a9775-295c-468e-8818-186bcb32ec2e,,"Crystal, Stephen",Stephen Crystal,Crystal,,0,,,,,Other,individual,
 42768,21429dce-6bd7-4d52-91ef-da7d2cf9d936,,"Kayafas, Peter",Peter Kayafas,Kayafas,,0,,,,,Other,individual,

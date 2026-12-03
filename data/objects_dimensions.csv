@@ -156511,44 +156511,45 @@ objectid,element,dimensiontype,dimension,unitname
 131360,overall,width,35.5600000000,centimeters
 131362,overall,height,43.1800000000,centimeters
 131362,overall,width,31.7500000000,centimeters
-131364,page size,height,18.1000000000,centimeters
-131364,page size,width,12.7000000000,centimeters
-131365,overall,height,18.1000000000,centimeters
-131365,overall,width,12.7000000000,centimeters
-131366,overall,height,18.1000000000,centimeters
-131366,overall,width,25.4000000000,centimeters
-131367,overall,height,18.1000000000,centimeters
-131367,overall,width,25.4000000000,centimeters
-131368,overall,height,18.1000000000,centimeters
-131368,overall,width,25.4000000000,centimeters
-131369,overall,height,18.1000000000,centimeters
-131369,overall,width,25.4000000000,centimeters
+131364,overall size,depth,0.9000000000,centimeters
+131364,overall size,height,19.1000000000,centimeters
+131364,overall size,width,13.5000000000,centimeters
+131365,page size,height,18.1000000000,centimeters
+131365,page size,width,12.7000000000,centimeters
+131366,page size,height,18.1000000000,centimeters
+131366,page size,width,25.4000000000,centimeters
+131367,page size,height,18.1000000000,centimeters
+131367,page size,width,25.4000000000,centimeters
+131368,page size,height,18.1000000000,centimeters
+131368,page size,width,25.4000000000,centimeters
+131369,page size,height,18.1000000000,centimeters
+131369,page size,width,25.4000000000,centimeters
 131370,overall,height,18.1000000000,centimeters
 131370,overall,width,25.4000000000,centimeters
-131371,overall,height,18.1000000000,centimeters
-131371,overall,width,25.4000000000,centimeters
-131372,overall,height,18.1000000000,centimeters
-131372,overall,width,25.4000000000,centimeters
-131373,overall,height,25.4000000000,centimeters
-131373,overall,width,18.1000000000,centimeters
-131374,overall,height,12.7000000000,centimeters
-131374,overall,width,18.1000000000,centimeters
-131375,overall,height,12.7000000000,centimeters
-131375,overall,width,18.1000000000,centimeters
-131376,overall,height,18.1000000000,centimeters
-131376,overall,width,12.7000000000,centimeters
-131377,overall,height,18.1000000000,centimeters
-131377,overall,width,12.7000000000,centimeters
-131378,overall,height,25.4000000000,centimeters
-131378,overall,width,18.1000000000,centimeters
-131379,overall,height,18.1000000000,centimeters
-131379,overall,width,25.4000000000,centimeters
-131380,overall,height,25.4000000000,centimeters
-131380,overall,width,18.1000000000,centimeters
-131381,overall,height,12.7000000000,centimeters
-131381,overall,width,18.1000000000,centimeters
-131382,overall,height,12.7000000000,centimeters
-131382,overall,width,18.1000000000,centimeters
+131371,page size,height,12.7000000000,centimeters
+131371,page size,width,18.1000000000,centimeters
+131372,page size,height,18.1000000000,centimeters
+131372,page size,width,25.4000000000,centimeters
+131373,page size,height,25.4000000000,centimeters
+131373,page size,width,18.1000000000,centimeters
+131374,page size,height,12.7000000000,centimeters
+131374,page size,width,18.1000000000,centimeters
+131375,page size,height,12.7000000000,centimeters
+131375,page size,width,18.1000000000,centimeters
+131376,page size,height,18.1000000000,centimeters
+131376,page size,width,12.7000000000,centimeters
+131377,page size,height,12.7000000000,centimeters
+131377,page size,width,18.1000000000,centimeters
+131378,page size,height,25.4000000000,centimeters
+131378,page size,width,18.1000000000,centimeters
+131379,page size,height,18.1000000000,centimeters
+131379,page size,width,25.4000000000,centimeters
+131380,page size,height,25.4000000000,centimeters
+131380,page size,width,18.1000000000,centimeters
+131381,page size,height,12.7000000000,centimeters
+131381,page size,width,18.1000000000,centimeters
+131382,page size,height,18.1000000000,centimeters
+131382,page size,width,12.7000000000,centimeters
 131383,overall,height,25.9000000000,centimeters
 131383,overall,width,36.9000000000,centimeters
 131384,sheet,height,21.0000000000,centimeters
@@ -202031,10 +202032,96 @@ objectid,element,dimensiontype,dimension,unitname
 203989,overall,width,302.8000000000,centimeters
 203990,image,height,20.0025400051,centimeters
 203990,image,width,23.7000000000,centimeters
-203991,image,height,25.1000000000,centimeters
+203991,image,height,25.4000000000,centimeters
 203991,image,width,20.3000000000,centimeters
-204006,image,height,25.4000508001,centimeters
-204006,image,width,20.3200406401,centimeters
+203992,image,height,25.7000000000,centimeters
+203992,image,width,20.3000000000,centimeters
+203993,image,height,25.4000000000,centimeters
+203993,image,width,20.3000000000,centimeters
+203994,image,height,25.4000000000,centimeters
+203994,image,width,20.3000000000,centimeters
+203995,image,height,25.4000000000,centimeters
+203995,image,width,20.3000000000,centimeters
+203996,image,height,25.7000000000,centimeters
+203996,image,width,20.3000000000,centimeters
+203997,image,height,25.4000000000,centimeters
+203997,image,width,20.3000000000,centimeters
+203998,image,height,25.7000000000,centimeters
+203998,image,width,20.3000000000,centimeters
+203999,image,height,25.7000000000,centimeters
+203999,image,width,20.0000000000,centimeters
+204000,image,height,25.7000000000,centimeters
+204000,image,width,20.3000000000,centimeters
+204001,image,height,25.4000000000,centimeters
+204001,image,width,20.3000000000,centimeters
+204002,image,height,25.7000000000,centimeters
+204002,image,width,20.3000000000,centimeters
+204003,image,height,25.4000000000,centimeters
+204003,image,width,20.0000000000,centimeters
+204004,image,height,25.4000000000,centimeters
+204004,image,width,20.3000000000,centimeters
+204005,image,height,25.7000000000,centimeters
+204005,image,width,20.3000000000,centimeters
+204006,image,height,25.4000000000,centimeters
+204006,image,width,20.3000000000,centimeters
+204007,image,height,25.4000000000,centimeters
+204007,image,width,20.3000000000,centimeters
+204008,image,height,25.4000000000,centimeters
+204008,image,width,20.3000000000,centimeters
+204009,image,height,25.4000000000,centimeters
+204009,image,width,20.0000000000,centimeters
+204010,image,height,25.7000000000,centimeters
+204010,image,width,20.3000000000,centimeters
+204011,image,height,25.4000000000,centimeters
+204011,image,width,20.3000000000,centimeters
+204012,image,height,25.4000000000,centimeters
+204012,image,width,20.3000000000,centimeters
+204013,image,height,25.7000000000,centimeters
+204013,image,width,20.3000000000,centimeters
+204014,image,height,25.4000000000,centimeters
+204014,image,width,20.0000000000,centimeters
+204015,image,height,25.4000000000,centimeters
+204015,image,width,20.3000000000,centimeters
+204016,image,height,25.4000000000,centimeters
+204016,image,width,20.3000000000,centimeters
+204017,image,height,25.7000000000,centimeters
+204017,image,width,20.3000000000,centimeters
+204018,image,height,25.7000000000,centimeters
+204018,image,width,20.3000000000,centimeters
+204019,image,height,25.4000000000,centimeters
+204019,image,width,20.0000000000,centimeters
+204020,image,height,25.7000000000,centimeters
+204020,image,width,20.3000000000,centimeters
+204021,image,height,25.4000000000,centimeters
+204021,image,width,20.3000000000,centimeters
+204022,image,height,25.7000000000,centimeters
+204022,image,width,20.3000000000,centimeters
+204023,image,height,25.7000000000,centimeters
+204023,image,width,20.3000000000,centimeters
+204024,image,height,25.7000000000,centimeters
+204024,image,width,20.3000000000,centimeters
+204025,image,height,25.7000000000,centimeters
+204025,image,width,20.3000000000,centimeters
+204026,image,height,25.4000000000,centimeters
+204026,image,width,20.3000000000,centimeters
+204027,image,height,25.7000000000,centimeters
+204027,image,width,20.3000000000,centimeters
+204028,image,height,25.4000000000,centimeters
+204028,image,width,20.3000000000,centimeters
+204029,image,height,25.4000000000,centimeters
+204029,image,width,20.3000000000,centimeters
+204030,image,height,25.7000000000,centimeters
+204030,image,width,20.3000000000,centimeters
+204031,image,height,25.4000000000,centimeters
+204031,image,width,20.3000000000,centimeters
+204032,image,height,25.4000000000,centimeters
+204032,image,width,20.0000000000,centimeters
+204033,image,height,25.4000000000,centimeters
+204033,image,width,20.3000000000,centimeters
+204034,image,height,25.4000000000,centimeters
+204034,image,width,20.3000000000,centimeters
+204035,image,height,25.4000000000,centimeters
+204035,image,width,20.0000000000,centimeters
 204058,image,height,20.3000000000,centimeters
 204058,image,width,25.1000000000,centimeters
 204059,image,height,24.3000000000,centimeters
@@ -235045,13 +235132,5 @@ objectid,element,dimensiontype,dimension,unitname
 235420,page size,width,14.0000000000,centimeters
 235421,page size,height,8.7000000000,centimeters
 235421,page size,width,14.0000000000,centimeters
-235422,page size,height,8.7000000000,centimeters
-235422,page size,width,14.0000000000,centimeters
-235423,page size,height,8.7000000000,centimeters
-235423,page size,width,14.0000000000,centimeters
-235424,page size,height,8.7000000000,centimeters
-235424,page size,width,14.0000000000,centimeters
-235425,page size,height,8.7000000000,centimeters
-235425,page size,width,14.0000000000,centimeters
 235426,sheet,height,14.0000000000,centimeters
 235426,sheet,width,11.0000000000,centimeters
