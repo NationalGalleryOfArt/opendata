@@ -114,7 +114,7 @@ constituentid,uuid,ulanid,preferreddisplayname,forwarddisplayname,lastname,displ
 133,581405ff-a18c-4464-a611-af7ca7b873e8,500022577,"Badger, Joseph",Joseph Badger,Badger,"American, 1708 - 1765",1,1708,1765,1701 to 1725,American,American,individual,Q3184555
 134,095d2a44-0a66-4c49-9b84-f8fda7fb53da,,"Abbott, Gordon, Mr.",Mr. Gordon Abbott,Abbott,"American, 1904 - 1973",0,1904,1973,1901 to 1925,American,American,individual,
 135,eea53e6e-efeb-43e7-afa5-a5f61a707f16,,"Achelis, Elisabeth, Miss",Miss Elisabeth Achelis,Achelis,"American, 1880 - 1973",0,1880,1973,1876 to 1900,American,American,individual,
-136,8f76ea69-0e3d-44ce-92ba-9a85001d2a7a,,"Achilles, Theodore C., Mr.",Mr. Theodore C. Achilles,Achilles,"American, 1905 - 1986",0,1905,1986,1901 to 1925,American,American,individual,
+136,8f76ea69-0e3d-44ce-92ba-9a85001d2a7a,,"Achilles, Theodore C., Mr.",Mr. Theodore C. Achilles,Achilles,"American, 1905 - 1986",0,1905,1986,1901 to 1925,American,American,individual,Q7781671
 137,507aa4a8-6222-4ef3-9dc3-6cf853fe1512,,"Adams, George Matthew, Mrs.",Mrs. George Matthew Adams,Adams,,0,,,,,Other,individual,
 138,dfba1e04-5db2-44f8-9374-845eb7ca2573,,"Adams, George Matthew",George Matthew Adams,Adams,"American, 1878 - 1962",0,1878,1962,1876 to 1900,American,American,individual,
 139,2b53b71d-c206-43e5-b770-5bdbdbbc6d5f,,"Adams, William Howard, Mr. and Mrs.",Mr. and Mrs. William Howard Adams,Adams,,0,,,,,Other,couple,
@@ -15039,7 +15039,7 @@ constituentid,uuid,ulanid,preferreddisplayname,forwarddisplayname,lastname,displ
 26615,c525f185-1473-4c78-81b6-2f7d84826ae9,,"Spink, C. Marshall",C. Marshall Spink,Spink,British,0,,,,British,British,individual,
 26617,777ab2e3-11ce-416e-b842-fe80e9c51519,,Sloan & Roman,Sloan & Roman,,,0,,,,,Other,corporate,
 26618,ca9207a1-7dcf-42e5-86bd-a6f9ae8303b9,,Deslandes,Deslandes,Deslandes,"French, active late 19th century",0,,,,French,French,individual,
-26622,49335782-f94d-46c7-a735-5baae1b5997e,,Achim Moeller,Achim Moeller,,est. 1972,0,1972,,1951 to 1975,,Other,corporate,
+26622,49335782-f94d-46c7-a735-5baae1b5997e,,Achim Moeller,Achim Moeller,,est. 1972,0,1972,,1951 to 1975,,Other,corporate,Q121858
 26623,9beb14ef-1547-4c5d-b580-c5f54f1b8e95,,"Hirsch, Eugène",Eugène Hirsch,Hirsch,French,0,,,,French,French,individual,
 26624,b0b2b1c7-71ad-460e-850c-163a73d1ae6d,,"Lévy, Georges",Georges Lévy,Lévy,French,0,,,,French,French,individual,
 26625,2ef4d977-31d2-4baa-9a08-8c15f4902e73,,"La Tour d'Auvergne-Lauraguais, Elisabeth Marguerite, Princesse de","Elisabeth Marguerite, Princesse de La Tour d'Auvergne-Lauraguais",La Tour d'Auvergne-Lauraguais,French,0,,,,French,French,individual,
@@ -19772,7 +19772,7 @@ constituentid,uuid,ulanid,preferreddisplayname,forwarddisplayname,lastname,displ
 35163,262305ff-0677-452d-9da7-e7b57b1974f6,,Marlborough Graphics,Marlborough Graphics,,,1,,,,American,American,corporate,
 35164,9c6acd0b-7e55-4d90-9aef-bec2d8468c59,,"Hartle Properties, Inc.","Hartle Properties, Inc.",,,0,,,,,Other,corporate,
 35165,24b5a9a2-8b35-454a-b146-1c4f5666c60c,,American Artists Group,American Artists Group,,,1,,,,American,American,corporate,
-35167,bf80d5a1-5cbb-4c8d-aa20-61cf0a71008b,,"Rudolf, C.R.",C.R. Rudolf,Rudolf,"British, died 1975",0,1875,1975,1851 to 1875,British,British,individual,
+35167,bf80d5a1-5cbb-4c8d-aa20-61cf0a71008b,,"Rudolf, C.R.",C.R. Rudolf,Rudolf,"British, 1884- 1974",0,1884,1974,1876 to 1900,British,British,individual,
 35168,6d89c634-9d75-4776-b7a1-f20777597763,,"von den Velden, Katia",Katia von den Velden,von den Velden,German,1,,,,German,German,individual,
 35169,29436a2d-e85d-40c4-86d6-2b9b0fa98b3e,,"Perregaux, Jean Frédéric",Jean Frédéric Perregaux,Perregaux,"French, born Switzerland, 1744 - 1808",0,1744,1808,1726 to 1750,French,French,individual,
 35170,5664969b-4807-43b4-b3c7-e6af978e11af,500335067,"Denison, Harold",Harold Denison,Denison,"American, 1887 - 1940",1,1887,1940,1876 to 1900,American,American,individual,
@@ -21302,7 +21302,7 @@ constituentid,uuid,ulanid,preferreddisplayname,forwarddisplayname,lastname,displ
 39353,26cba632-f9ae-4184-bd82-8c87976da0c1,,"Raverat, Gwen",Gwen Raverat,Raverat,"British, 1885 - 1957",1,1885,1957,1876 to 1900,British,British,individual,
 39357,6a3ab380-441b-4b0c-82d2-169acf96ad1e,,"Seding, Volker",Volker Seding,Seding,"Canadian, 1943 - 2007",1,1943,2007,1926 to 1950,Canadian,Canadian,individual,Q54807405
 39378,7ba50b89-b55a-4869-8875-ac709cd668fb,500059149,"Serrano, Andres",Andres Serrano,Serrano,"American, born 1950",1,1950,,1926 to 1950,American,American,individual,
-39379,ec5070fc-d825-4a4c-9ff9-1810aa050785,,"Acheson, Alice Stanley",Alice Stanley Acheson,Acheson,"American, 1895 - 1996",0,1895,1996,1876 to 1900,American,American,individual,
+39379,ec5070fc-d825-4a4c-9ff9-1810aa050785,,"Acheson, Alice Stanley",Alice Stanley Acheson,Acheson,"American, 1895 - 1996",0,1895,1996,1876 to 1900,American,American,individual,Q21666041
 39393,f6523b83-4f5e-4b3c-8afe-5dc95c80160a,,"Remmey, Paul Baker",Paul Baker Remmey,Remmey,"American, 1903 - 1957",1,1903,1957,1901 to 1925,American,American,individual,Q105822388
 39400,56ef2cf1-4ba5-4bd4-a863-33915daafe3e,500024104,"Baker, Joseph E.",Joseph E. Baker,Baker,"American, 1837 - 1914",1,1837,1914,1826 to 1850,American,American,individual,
 39403,bc0e2a26-9f3c-4d06-8064-3a928d09dbcb,,"Berryman, Clifford Kennedy",Clifford Kennedy Berryman,Berryman,"American, 1869 - 1949",1,1869,1949,1851 to 1875,American,American,individual,
@@ -22075,7 +22075,7 @@ constituentid,uuid,ulanid,preferreddisplayname,forwarddisplayname,lastname,displ
 42946,a8e7ce05-3814-4d59-b579-4a9013c63419,,"Tibbs, Thurlow Evans, Jr.","Thurlow Evans Tibbs, Jr.",Tibbs,"American, 1952 - 1997",0,1952,1997,1951 to 1975,American,American,individual,
 42947,5943237b-387b-4318-a50b-ecb13c306a52,,"Moore, Lydia Park",Lydia Park Moore,Moore,,0,,,,,Other,individual,
 42950,d5e8effd-1218-4bad-a0d9-ae2f81670fcd,,Hemphill Fine Arts,Hemphill Fine Arts,,,0,,,,,Other,corporate,
-42952,82297bdf-eb2e-4eed-a70f-ea832463b422,,Ace Gallery,Ace Gallery,,,0,,,,,Other,corporate,
+42952,82297bdf-eb2e-4eed-a70f-ea832463b422,500244419,Ace Gallery,Ace Gallery,Ace Gallery,,0,,,,American,American,corporate,Q4672976
 42954,21efa4fa-0187-45a8-8b6c-bd423f3574a0,,"Thom, Mrs. Corcoran",Mrs. Corcoran Thom,Thom,"American, 1877 - 1957",0,1877,1957,1876 to 1900,American,American,individual,
 42955,f40949e8-8e44-46b7-b321-8bb2bc02b45e,,Bedi-Rassy Art Foundry,Bedi-Rassy Art Foundry,,,0,,,,,Other,corporate,
 42956,46e00c58-683c-4198-ac40-4c3a69326712,,"Shecter, Louis E.",Louis E. Shecter,Shecter,"American, 1901 - 1992",0,1901,1992,1901 to 1925,American,American,individual,
@@ -27948,6 +27948,8 @@ constituentid,uuid,ulanid,preferreddisplayname,forwarddisplayname,lastname,displ
 54881,9dbea8a4-a64a-4061-b222-94564a4908f6,,Baron Berthold-Joseph (Berthie) and Gaëtane-Gilberte Consiglio (Gigi) Urvater,Baron Berthold-Joseph (Berthie) and Gaëtane-Gilberte Consiglio (Gigi) Urvater,Urvater,,0,,,,Belgian,Belgian,couple,
 54882,5db628b8-efd9-480a-a40d-04d562029953,,Betty and Isaac Rudman,Betty and Isaac Rudman,,,0,,,,,Other,couple,
 54884,ebbe4686-b2ba-44f7-be21-8da2c598ac4b,,"Sze, Sarah",Sarah Sze,Sze,"American, born 1969",1,1969,,1951 to 1975,American,American,individual,
+54885,231ae33d-96ad-4642-841a-0ab1f165c9e9,,"Grey, Joel",Joel Grey,Grey,"American, born 1932",1,1932,,1926 to 1950,American,American,individual,
+54886,fa1f2f59-a774-4444-a99a-620b928b4f3a,,"Winokur, Neil",Neil Winokur,Winokur,"American, born 1945",1,1945,,1926 to 1950,American,American,individual,
 54888,b971527b-1241-4bbf-8ccb-3288b66005a8,,"Shanus, Michele",Michele Shanus,Shanus,,0,,,,,Other,individual,
 54889,52c5117e-8ee5-4309-990b-2023cb6d53bf,,The He Leon Foundation,The He Leon Foundation,,,0,,,,,Other,individual,
 54890,44891855-9ba1-45fe-9d3a-dc5ded3005b7,,Unrestricted Bequests -  Art Acquisition,Unrestricted Bequests -  Art Acquisition,,,0,,,,,Other,purchase_fund,
