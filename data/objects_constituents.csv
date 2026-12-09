@@ -488957,6 +488957,7 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 98192,820,1,owner,previous owner,,,- 1997,,1997,France,75005
 98192,1304,2,donor,donor,,,1997-02-11,1997,1997,United States,22957
 98192,2426,1,artist,artist,,,,,,,
+98192,52430,2,artist,publisher,,,,,,,
 98193,12,2,owner,current owner,,,1997 -,1997,,United States,20565
 98193,820,1,donor,source,,,,,,France,75005
 98193,820,1,owner,previous owner,,,- 1997,,1997,France,75005
@@ -850031,11 +850032,14 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 234200,54740,4,donor,donor,,,,,,,
 234258,12,2,owner,current owner,,,,,,,
 234258,219,2,donor,donor,,,,,,,
-234258,465,3,donor,donor,,,,,,,
+234258,10218,3,donor,donor,,,,,,,
+234258,46883,6,donor,donor,,,,,,,
+234258,51984,7,donor,donor,,,,,,,
 234258,52148,1,donor,source,,,,,,,
 234258,52148,1,owner,previous owner,,,,,,United States,10011
 234258,54764,1,artist,artist,,,,,,,
-234258,54773,4,donor,donor,,,,,,,
+234258,54773,5,donor,donor,,,,,,,
+234258,55167,4,donor,donor,,,,,,,
 234261,12,4,owner,current owner,,,,,,,
 234261,786,1,owner,previous owner,,,c. 1985,1985,1985,,
 234261,3030,1,artist,artist,,,,,,,
