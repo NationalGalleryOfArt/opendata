@@ -79656,6 +79656,8 @@ objectid,element,dimensiontype,dimension,unitname
 58558,image,width,31.2000000000,centimeters
 58567,sheet,height,45.0000000000,centimeters
 58567,sheet,width,32.0000000000,centimeters
+58572,plate,height,48.0000000000,centimeters
+58572,plate,width,39.0000000000,centimeters
 58600,overall,height,19.3000000000,centimeters
 58600,overall,width,27.7000000000,centimeters
 58602,plate,height,8.3000000000,centimeters
@@ -223076,8 +223078,8 @@ objectid,element,dimensiontype,dimension,unitname
 223563,page size,width,40.0000000000,centimeters
 223564,page size,height,55.5000000000,centimeters
 223564,page size,width,40.0000000000,centimeters
-223565,page size,height,55.5000000000,centimeters
-223565,page size,width,40.0000000000,centimeters
+223565,page size,height,40.0000000000,centimeters
+223565,page size,width,55.5000000000,centimeters
 223566,page size,height,55.5000000000,centimeters
 223566,page size,width,40.0000000000,centimeters
 223567,page size,height,55.5000000000,centimeters
@@ -233809,6 +233811,8 @@ objectid,element,dimensiontype,dimension,unitname
 233980,image,width,58.0000000000,centimeters
 233981,image,height,30.5000000000,centimeters
 233981,image,width,47.0000000000,centimeters
+233982,image,height,45.0850901702,centimeters
+233982,image,width,30.4800609601,centimeters
 233983,image,height,43.1800863602,centimeters
 233983,image,width,56.1341122682,centimeters
 233984,image,height,69.8501397003,centimeters
@@ -234076,6 +234080,8 @@ objectid,element,dimensiontype,dimension,unitname
 234537,image,width,88.2651765304,centimeters
 234538,image,height,64.7701295403,centimeters
 234538,image,width,114.3002286005,centimeters
+234539,image,height,20.3200406401,centimeters
+234539,image,width,16.5100330201,centimeters
 234540,image,height,90.1701803404,centimeters
 234540,image,width,115.5702311405,centimeters
 234541,image,height,76.2001524003,centimeters
@@ -234100,6 +234106,10 @@ objectid,element,dimensiontype,dimension,unitname
 234717,image,width,20.5000000000,centimeters
 234718,image,height,20.0000000000,centimeters
 234718,image,width,33.0000000000,centimeters
+234719,image,height,25.4000508001,centimeters
+234719,image,width,36.1950723901,centimeters
+234720,image,height,25.4000508001,centimeters
+234720,image,width,36.1950723901,centimeters
 234721,image,height,16.7000000000,centimeters
 234721,image,width,11.3000000000,centimeters
 234726,plate,height,12.6000000000,centimeters
@@ -234122,6 +234132,14 @@ objectid,element,dimensiontype,dimension,unitname
 234734,plate,width,17.8000000000,centimeters
 234735,image/plate,height,60.6000000000,centimeters
 234735,image/plate,width,60.4000000000,centimeters
+234736,image,height,38.1000762002,centimeters
+234736,image,width,38.1000762002,centimeters
+234737,image,height,38.1000762002,centimeters
+234737,image,width,38.1000762002,centimeters
+234738,image,height,38.1000762002,centimeters
+234738,image,width,38.1000762002,centimeters
+234739,image,height,38.1000762002,centimeters
+234739,image,width,38.1000762002,centimeters
 234757,overall,depth,2.5000000000,centimeters
 234757,overall,height,28.0000000000,centimeters
 234757,overall,width,37.0000000000,centimeters
