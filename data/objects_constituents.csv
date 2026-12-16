@@ -850089,6 +850089,12 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 234397,54850,1,artist,artist,,,,,,,
 234397,54850,1,donor,source,,,,,,,
 234397,54850,1,owner,previous owner,,,,,,,
+234427,12,2,owner,current owner,,,,,,,
+234427,14034,2,donor,donor,,,,,,,
+234427,24355,3,donor,donor,,,,,,,
+234427,54014,1,donor,source,,,,,,,
+234427,54014,1,owner,previous owner,,,,,,United States,10013
+234427,54855,1,artist,artist,,,,,,,
 234441,12,2,owner,current owner,,,,,,,
 234441,441,2,donor,donor,,,,,,,
 234441,52346,1,artist,artist,,,,,,,
