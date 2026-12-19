@@ -233048,6 +233048,8 @@ objectid,element,dimensiontype,dimension,unitname
 231991,image,width,6.1000000000,centimeters
 231992,image,height,9.1000000000,centimeters
 231992,image,width,5.9000000000,centimeters
+231993,image,height,14.0000000000,centimeters
+231993,image,width,9.9000000000,centimeters
 231994,image,height,10.2000000000,centimeters
 231994,image,width,15.6000000000,centimeters
 231995,image,height,10.1000000000,centimeters
@@ -233291,8 +233293,6 @@ objectid,element,dimensiontype,dimension,unitname
 232168,overall,depth,0.3000000000,centimeters
 232168,overall,height,19.7000000000,centimeters
 232168,overall,width,14.6000000000,centimeters
-232172,image,height,7.0000000000,centimeters
-232172,image,width,5.5000000000,centimeters
 232178,overall,height,92.7101854204,centimeters
 232178,overall,width,84.4551689103,centimeters
 232179,overall,height,210.8204216408,centimeters
@@ -234036,6 +234036,10 @@ objectid,element,dimensiontype,dimension,unitname
 234397,image,width,59.0551181102,centimeters
 234398,image,height,48.0000000000,centimeters
 234398,image,width,135.9000000000,centimeters
+234400,image,height,30.8000000000,centimeters
+234400,image,width,46.1000000000,centimeters
+234407,image,height,32.4000000000,centimeters
+234407,image,width,48.0000000000,centimeters
 234427,overall,depth,10.1600203200,centimeters
 234427,overall,height,53.3401066802,centimeters
 234427,overall,width,345.4406908814,centimeters
