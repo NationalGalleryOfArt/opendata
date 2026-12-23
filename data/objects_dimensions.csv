@@ -3191,7 +3191,7 @@ objectid,element,dimensiontype,dimension,unitname
 2526,page size,height,17.8000000000,centimeters
 2526,page size,width,11.5000000000,centimeters
 2537,book,depth,3.0000000000,centimeters
-2537,book,height,56.7000000000,centimeters
+2537,book,height,56.5000000000,centimeters
 2537,book,width,42.0000000000,centimeters
 2538,sheet,height,28.0000000000,centimeters
 2538,sheet,width,20.2000000000,centimeters
@@ -234032,6 +234032,8 @@ objectid,element,dimensiontype,dimension,unitname
 234372,overall,depth,6.9850139700,centimeters
 234372,overall,height,76.2001524003,centimeters
 234372,overall,width,60.9601219202,centimeters
+234384,image,height,46.9900939802,centimeters
+234384,image,width,36.8300736601,centimeters
 234396,image,height,73.6601473203,centimeters
 234396,image,width,59.0551181102,centimeters
 234397,image,height,73.6601473203,centimeters
@@ -234106,6 +234108,8 @@ objectid,element,dimensiontype,dimension,unitname
 234542,image,width,99.6951993904,centimeters
 234543,sheet,height,101.6002032004,centimeters
 234543,sheet,width,76.2001524003,centimeters
+234555,image,height,52.7051054102,centimeters
+234555,image,width,38.1000762002,centimeters
 234646,overall,height,58.5000000000,centimeters
 234646,overall,width,73.7000000000,centimeters
 234668,sheet,height,45.8000000000,centimeters

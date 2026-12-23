@@ -850084,6 +850084,11 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 234372,54829,1,donor,source,,,,,,,
 234372,54829,1,owner,previous owner,,,,,,,
 234372,55108,2,owner,previous owner,,,2026,2026,2026,,
+234384,12,2,owner,current owner,,,,,,,
+234384,35183,2,donor,donor,,,,,,,
+234384,51028,1,artist,artist,,,,,,,
+234384,51512,1,donor,source,,,,,,,
+234384,51512,1,owner,previous owner,,,,,,,
 234396,12,2,owner,current owner,,,,,,,
 234396,35269,2,donor,donor,,,,,,,
 234396,54850,1,artist,artist,,,,,,,
@@ -850298,6 +850303,11 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 234543,35637,1,owner,previous owner,,,,,,,
 234543,35637,2,donor,donor,,,,,,,
 234543,54886,1,artist,artist,,,,,,,
+234555,12,2,owner,current owner,,,,,,,
+234555,35183,2,donor,donor,,,,,,,
+234555,51028,1,artist,artist,,,,,,,
+234555,51512,1,donor,source,,,,,,,
+234555,51512,1,owner,previous owner,,,,,,,
 234646,12,3,owner,current owner,,,2001 -,2001,,United States,20565
 234646,465,2,donor,donor,,,2001-02-01,2001,2001,,
 234646,896,1,donor,source,,,,,,United States,10021
