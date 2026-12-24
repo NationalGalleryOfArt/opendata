@@ -204037,200 +204037,136 @@ objectid,element,dimensiontype,dimension,unitname
 205921,image,width,18.3000000000,centimeters
 205926,page size,height,21.5900000000,centimeters
 205926,page size,width,13.9700000000,centimeters
-205927,book,depth,1.9050038100,centimeters
-205927,book,height,21.5900431801,centimeters
-205927,book,width,13.9700279401,centimeters
-205928,book,depth,1.9050038100,centimeters
-205928,book,height,21.5900431801,centimeters
-205928,book,width,13.9700279401,centimeters
-205929,book,depth,1.9050038100,centimeters
-205929,book,height,21.5900431801,centimeters
-205929,book,width,13.9700279401,centimeters
-205930,book,depth,1.9050038100,centimeters
-205930,book,height,21.5900431801,centimeters
-205930,book,width,13.9700279401,centimeters
-205931,book,depth,1.9050038100,centimeters
-205931,book,height,21.5900431801,centimeters
-205931,book,width,13.9700279401,centimeters
-205932,book,depth,1.9050038100,centimeters
-205932,book,height,21.5900431801,centimeters
-205932,book,width,13.9700279401,centimeters
-205933,book,depth,1.9050038100,centimeters
-205933,book,height,21.5900431801,centimeters
-205933,book,width,13.9700279401,centimeters
-205934,book,depth,1.9050038100,centimeters
-205934,book,height,21.5900431801,centimeters
-205934,book,width,13.9700279401,centimeters
-205935,book,depth,1.9050038100,centimeters
-205935,book,height,21.5900431801,centimeters
-205935,book,width,13.9700279401,centimeters
-205936,book,depth,1.9050038100,centimeters
-205936,book,height,21.5900431801,centimeters
-205936,book,width,13.9700279401,centimeters
-205937,book,depth,1.9050038100,centimeters
-205937,book,height,21.5900431801,centimeters
-205937,book,width,13.9700279401,centimeters
-205938,book,depth,1.9050038100,centimeters
-205938,book,height,21.5900431801,centimeters
-205938,book,width,13.9700279401,centimeters
-205939,book,depth,1.9050038100,centimeters
-205939,book,height,21.5900431801,centimeters
-205939,book,width,13.9700279401,centimeters
-205940,book,depth,1.9050038100,centimeters
-205940,book,height,21.5900431801,centimeters
-205940,book,width,13.9700279401,centimeters
-205941,book,depth,1.9050038100,centimeters
-205941,book,height,21.5900431801,centimeters
-205941,book,width,13.9700279401,centimeters
-205942,book,depth,1.9050038100,centimeters
-205942,book,height,21.5900431801,centimeters
-205942,book,width,13.9700279401,centimeters
-205943,book,depth,1.9050038100,centimeters
-205943,book,height,21.5900431801,centimeters
-205943,book,width,13.9700279401,centimeters
-205944,book,depth,1.9050038100,centimeters
-205944,book,height,21.5900431801,centimeters
-205944,book,width,13.9700279401,centimeters
-205945,book,depth,1.9050038100,centimeters
-205945,book,height,21.5900431801,centimeters
-205945,book,width,13.9700279401,centimeters
-205946,book,depth,1.9050038100,centimeters
-205946,book,height,21.5900431801,centimeters
-205946,book,width,13.9700279401,centimeters
-205947,book,depth,1.9050038100,centimeters
-205947,book,height,21.5900431801,centimeters
-205947,book,width,13.9700279401,centimeters
-205948,book,depth,1.9050038100,centimeters
-205948,book,height,21.5900431801,centimeters
-205948,book,width,13.9700279401,centimeters
-205949,book,depth,1.9050038100,centimeters
-205949,book,height,21.5900431801,centimeters
-205949,book,width,13.9700279401,centimeters
-205950,book,depth,1.9050038100,centimeters
-205950,book,height,21.5900431801,centimeters
-205950,book,width,13.9700279401,centimeters
-205951,book,depth,1.9050038100,centimeters
-205951,book,height,21.5900431801,centimeters
-205951,book,width,13.9700279401,centimeters
-205952,book,depth,1.9050038100,centimeters
-205952,book,height,21.5900431801,centimeters
-205952,book,width,13.9700279401,centimeters
-205953,book,depth,1.9050038100,centimeters
-205953,book,height,21.5900431801,centimeters
-205953,book,width,13.9700279401,centimeters
-205954,book,depth,1.9050038100,centimeters
-205954,book,height,21.5900431801,centimeters
-205954,book,width,13.9700279401,centimeters
-205955,book,depth,1.9050038100,centimeters
-205955,book,height,21.5900431801,centimeters
-205955,book,width,13.9700279401,centimeters
-205956,book,depth,1.9050038100,centimeters
-205956,book,height,21.5900431801,centimeters
-205956,book,width,13.9700279401,centimeters
-205957,book,depth,1.9050038100,centimeters
-205957,book,height,21.5900431801,centimeters
-205957,book,width,13.9700279401,centimeters
-205958,book,depth,1.9050038100,centimeters
-205958,book,height,21.5900431801,centimeters
-205958,book,width,13.9700279401,centimeters
-205959,book,depth,1.9050038100,centimeters
-205959,book,height,21.5900431801,centimeters
-205959,book,width,13.9700279401,centimeters
-205960,book,depth,1.9050038100,centimeters
-205960,book,height,21.5900431801,centimeters
-205960,book,width,13.9700279401,centimeters
-205961,book,depth,1.9050038100,centimeters
-205961,book,height,21.5900431801,centimeters
-205961,book,width,13.9700279401,centimeters
-205962,book,depth,1.9050038100,centimeters
-205962,book,height,21.5900431801,centimeters
-205962,book,width,13.9700279401,centimeters
-205963,book,depth,1.9050038100,centimeters
-205963,book,height,21.5900431801,centimeters
-205963,book,width,13.9700279401,centimeters
-205964,book,depth,1.9050038100,centimeters
-205964,book,height,21.5900431801,centimeters
-205964,book,width,13.9700279401,centimeters
-205965,book,depth,1.9050038100,centimeters
-205965,book,height,21.5900431801,centimeters
-205965,book,width,13.9700279401,centimeters
-205966,book,depth,1.9050038100,centimeters
-205966,book,height,21.5900431801,centimeters
-205966,book,width,13.9700279401,centimeters
-205967,book,depth,1.9050038100,centimeters
-205967,book,height,21.5900431801,centimeters
-205967,book,width,13.9700279401,centimeters
-205968,book,depth,1.9050038100,centimeters
-205968,book,height,21.5900431801,centimeters
-205968,book,width,13.9700279401,centimeters
-205969,book,depth,1.9050038100,centimeters
-205969,book,height,21.5900431801,centimeters
-205969,book,width,13.9700279401,centimeters
-205970,book,depth,1.9050038100,centimeters
-205970,book,height,21.5900431801,centimeters
-205970,book,width,13.9700279401,centimeters
-205971,book,depth,1.9050038100,centimeters
-205971,book,height,21.5900431801,centimeters
-205971,book,width,13.9700279401,centimeters
-205972,book,depth,1.9050038100,centimeters
-205972,book,height,21.5900431801,centimeters
-205972,book,width,13.9700279401,centimeters
-205973,book,depth,1.9050038100,centimeters
-205973,book,height,21.5900431801,centimeters
-205973,book,width,13.9700279401,centimeters
-205974,book,depth,1.9050038100,centimeters
-205974,book,height,21.5900431801,centimeters
-205974,book,width,13.9700279401,centimeters
-205975,book,depth,1.9050038100,centimeters
-205975,book,height,21.5900431801,centimeters
-205975,book,width,13.9700279401,centimeters
-205976,book,depth,1.9050038100,centimeters
-205976,book,height,21.5900431801,centimeters
-205976,book,width,13.9700279401,centimeters
+205927,page size,height,21.5900000000,centimeters
+205927,page size,width,13.9700000000,centimeters
+205928,page size,height,21.5900000000,centimeters
+205928,page size,width,13.9700000000,centimeters
+205929,page size,height,21.5900000000,centimeters
+205929,page size,width,13.9700000000,centimeters
+205930,page size,height,21.5900000000,centimeters
+205930,page size,width,13.9700000000,centimeters
+205931,page size,height,21.5900000000,centimeters
+205931,page size,width,13.9700000000,centimeters
+205932,page size,height,21.5900000000,centimeters
+205932,page size,width,13.9700000000,centimeters
+205933,page size,height,21.5900000000,centimeters
+205933,page size,width,13.9700000000,centimeters
+205934,page size,height,21.5900000000,centimeters
+205934,page size,width,13.9700000000,centimeters
+205935,page size,height,21.5900000000,centimeters
+205935,page size,width,13.9700000000,centimeters
+205936,page size,height,21.5900000000,centimeters
+205936,page size,width,13.9700000000,centimeters
+205937,page size,height,21.5900000000,centimeters
+205937,page size,width,13.9700000000,centimeters
+205938,page size,height,21.5900000000,centimeters
+205938,page size,width,13.9700000000,centimeters
+205939,page size,height,21.5900000000,centimeters
+205939,page size,width,13.9700000000,centimeters
+205940,page size,height,21.5900000000,centimeters
+205940,page size,width,13.9700000000,centimeters
+205941,page size,height,21.5900000000,centimeters
+205941,page size,width,13.9700000000,centimeters
+205942,page size,height,21.5900000000,centimeters
+205942,page size,width,13.9700000000,centimeters
+205943,page size,height,21.5900000000,centimeters
+205943,page size,width,13.9700000000,centimeters
+205944,page size,height,21.5900000000,centimeters
+205944,page size,width,13.9700000000,centimeters
+205945,page size,height,21.5900000000,centimeters
+205945,page size,width,13.9700000000,centimeters
+205946,page size,height,21.5900000000,centimeters
+205946,page size,width,13.9700000000,centimeters
+205947,page size,height,21.5900000000,centimeters
+205947,page size,width,13.9700000000,centimeters
+205948,page size,height,21.5900000000,centimeters
+205948,page size,width,13.9700000000,centimeters
+205949,page size,height,21.5900000000,centimeters
+205949,page size,width,13.9700000000,centimeters
+205950,page size,height,21.5900000000,centimeters
+205950,page size,width,13.9700000000,centimeters
+205951,page size,height,21.5900000000,centimeters
+205951,page size,width,13.9700000000,centimeters
+205952,page size,height,21.5900000000,centimeters
+205952,page size,width,13.9700000000,centimeters
+205953,page size,height,21.5900000000,centimeters
+205953,page size,width,13.9700000000,centimeters
+205954,page size,height,21.5900000000,centimeters
+205954,page size,width,13.9700000000,centimeters
+205955,page size,height,21.5900000000,centimeters
+205955,page size,width,13.9700000000,centimeters
+205956,page size,height,21.5900000000,centimeters
+205956,page size,width,13.9700000000,centimeters
+205957,page size,height,21.5900000000,centimeters
+205957,page size,width,13.9700000000,centimeters
+205958,page size,height,21.5900000000,centimeters
+205958,page size,width,13.9700000000,centimeters
+205959,page size,height,21.5900000000,centimeters
+205959,page size,width,13.9700000000,centimeters
+205960,page size,height,21.5900000000,centimeters
+205960,page size,width,13.9700000000,centimeters
+205961,page size,height,21.5900000000,centimeters
+205961,page size,width,13.9700000000,centimeters
+205962,page size,height,21.5900000000,centimeters
+205962,page size,width,13.9700000000,centimeters
+205963,page size,height,21.5900000000,centimeters
+205963,page size,width,13.9700000000,centimeters
+205964,page size,height,21.5900000000,centimeters
+205964,page size,width,13.9700000000,centimeters
+205965,page size,height,21.5900000000,centimeters
+205965,page size,width,13.9700000000,centimeters
+205966,page size,height,21.5900000000,centimeters
+205966,page size,width,13.9700000000,centimeters
+205967,page size,height,21.5900000000,centimeters
+205967,page size,width,13.9700000000,centimeters
+205968,page size,height,21.5900000000,centimeters
+205968,page size,width,13.9700000000,centimeters
+205969,page size,height,21.5900000000,centimeters
+205969,page size,width,13.9700000000,centimeters
+205970,page size,height,21.5900000000,centimeters
+205970,page size,width,13.9700000000,centimeters
+205971,page size,height,21.5900000000,centimeters
+205971,page size,width,13.9700000000,centimeters
+205972,page size,height,21.5900000000,centimeters
+205972,page size,width,13.9700000000,centimeters
+205973,page size,height,21.5900000000,centimeters
+205973,page size,width,13.9700000000,centimeters
+205974,page size,height,21.5900000000,centimeters
+205974,page size,width,13.9700000000,centimeters
+205975,page size,height,21.5900000000,centimeters
+205975,page size,width,13.9700000000,centimeters
+205976,page size,height,21.5900000000,centimeters
+205976,page size,width,13.9700000000,centimeters
 205977,overall,height,37.5000000000,centimeters
 205977,overall,width,31.4000000000,centimeters
-205978,book,depth,1.9050038100,centimeters
-205978,book,height,21.5900431801,centimeters
-205978,book,width,13.9700279401,centimeters
-205979,book,depth,1.9050038100,centimeters
-205979,book,height,21.5900431801,centimeters
-205979,book,width,13.9700279401,centimeters
-205980,book,depth,1.9050038100,centimeters
-205980,book,height,21.5900431801,centimeters
-205980,book,width,13.9700279401,centimeters
-205981,book,depth,1.9050038100,centimeters
-205981,book,height,21.5900431801,centimeters
-205981,book,width,13.9700279401,centimeters
-205982,book,depth,1.9050038100,centimeters
-205982,book,height,21.5900431801,centimeters
-205982,book,width,13.9700279401,centimeters
-205983,book,depth,1.9050038100,centimeters
-205983,book,height,21.5900431801,centimeters
-205983,book,width,13.9700279401,centimeters
-205984,book,depth,1.9050038100,centimeters
-205984,book,height,21.5900431801,centimeters
-205984,book,width,13.9700279401,centimeters
-205985,book,depth,1.9050038100,centimeters
-205985,book,height,21.5900431801,centimeters
-205985,book,width,13.9700279401,centimeters
-205986,book,depth,1.9050038100,centimeters
-205986,book,height,21.5900431801,centimeters
-205986,book,width,13.9700279401,centimeters
-205987,book,depth,1.9050038100,centimeters
-205987,book,height,21.5900431801,centimeters
-205987,book,width,13.9700279401,centimeters
-205988,book,depth,1.9050038100,centimeters
-205988,book,height,21.5900431801,centimeters
-205988,book,width,13.9700279401,centimeters
-205989,book,depth,1.9050038100,centimeters
-205989,book,height,21.5900431801,centimeters
-205989,book,width,13.9700279401,centimeters
-205990,book,depth,1.9050038100,centimeters
-205990,book,height,21.5900431801,centimeters
-205990,book,width,13.9700279401,centimeters
-205991,book,depth,1.9050038100,centimeters
-205991,book,height,21.5900431801,centimeters
-205991,book,width,13.9700279401,centimeters
+205978,page size,height,21.5900000000,centimeters
+205978,page size,width,13.9700000000,centimeters
+205979,page size,height,21.5900000000,centimeters
+205979,page size,width,13.9700000000,centimeters
+205980,page size,height,21.5900000000,centimeters
+205980,page size,width,13.9700000000,centimeters
+205981,page size,height,21.5900000000,centimeters
+205981,page size,width,13.9700000000,centimeters
+205982,page size,height,21.5900000000,centimeters
+205982,page size,width,13.9700000000,centimeters
+205983,page size,height,21.5900000000,centimeters
+205983,page size,width,13.9700000000,centimeters
+205984,page size,height,21.5900000000,centimeters
+205984,page size,width,13.9700000000,centimeters
+205985,page size,height,21.5900000000,centimeters
+205985,page size,width,13.9700000000,centimeters
+205986,page size,height,21.5900000000,centimeters
+205986,page size,width,13.9700000000,centimeters
+205987,page size,height,21.5900000000,centimeters
+205987,page size,width,13.9700000000,centimeters
+205988,page size,height,21.5900000000,centimeters
+205988,page size,width,13.9700000000,centimeters
+205989,page size,height,21.5900000000,centimeters
+205989,page size,width,13.9700000000,centimeters
+205990,page size,height,21.5900000000,centimeters
+205990,page size,width,13.9700000000,centimeters
+205991,page size,height,21.5900000000,centimeters
+205991,page size,width,13.9700000000,centimeters
 205992,book,depth,1.9050038100,centimeters
 205992,book,height,21.5900431801,centimeters
 205992,book,width,13.9700279401,centimeters
@@ -204354,9 +204290,8 @@ objectid,element,dimensiontype,dimension,unitname
 206032,book,depth,1.9050038100,centimeters
 206032,book,height,21.5900431801,centimeters
 206032,book,width,13.9700279401,centimeters
-206034,book,depth,1.9050038100,centimeters
-206034,book,height,21.5900431801,centimeters
-206034,book,width,13.9700279401,centimeters
+206034,page size,height,21.5900000000,centimeters
+206034,page size,width,13.9700000000,centimeters
 206052,overall,depth,33.0000000000,centimeters
 206052,overall,height,40.6000000000,centimeters
 206052,overall,width,38.1000000000,centimeters
@@ -234027,6 +233962,8 @@ objectid,element,dimensiontype,dimension,unitname
 234270,overall,width,42.0000000000,centimeters
 234272,overall,height,59.5000000000,centimeters
 234272,overall,width,46.5000000000,centimeters
+234273,open,height,99.2000000000,centimeters
+234273,open,width,143.2000000000,centimeters
 234295,image,height,62.2301244602,centimeters
 234295,image,width,97.4726949454,centimeters
 234372,overall,depth,6.9850139700,centimeters
