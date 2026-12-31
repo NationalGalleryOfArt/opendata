@@ -65766,13 +65766,15 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 11651,2718,1,owner,previous owner,,", Philadelphia, PA",- 1943,,1943,,
 11651,2718,2,donor,source,,,,,,,
 11651,2824,1,artist,artist,,,,,,,
-11652,12,2,owner,current owner,,,1943 -,1943,,United States,20565
+11652,12,3,owner,current owner,,,1943 -,1943,,United States,20565
 11652,2718,1,donor,donor,,,,,,,
-11652,2718,1,owner,previous owner,,", Philadelphia, PA",- 1943,,1943,,
 11652,2718,2,donor,source,,,,,,,
+11652,2718,2,owner,previous owner,,", Philadelphia, PA",- 1943,,1943,,
 11652,2977,2,artist,artist,,,,,,,
-11652,3267,1,artist,artist,and,,,,,,
+11652,3267,1,artist,artist,,,,,,,
 11652,3288,3,artist,artist after,,,,,,,
+11652,14451,1,owner,previous owner,,,,,,,
+11652,54759,4,artist,publisher,,,,,,,
 11653,12,2,owner,current owner,,,1943 -,1943,,United States,20565
 11653,2718,1,donor,donor,,,,,,,
 11653,2718,1,owner,previous owner,,", Philadelphia, PA",- 1943,,1943,,
@@ -301678,6 +301680,8 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 54404,707,2,donor,source,,,,,,United Kingdom - England,WC1A 1LN
 54404,2795,2,artist,artist after,,,,,,,
 54404,4739,1,artist,artist,,,,,,,
+54404,5423,3,artist,artist after,,,,,,,
+54404,5424,4,artist,artist after,,,,,,,
 54404,55179,2,owner,previous owner,,,,,,,
 54405,12,2,owner,current owner,,,1974 -,1974,,United States,20565
 54405,193,1,donor,donor,,,,,,,
@@ -301685,6 +301689,8 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 54405,707,2,donor,source,,,,,,United Kingdom - England,WC1A 1LN
 54405,2795,2,artist,artist after,,,,,,,
 54405,4739,1,artist,artist,,,,,,,
+54405,5423,4,artist,artist after,,,,,,,
+54405,5424,5,artist,artist after,,,,,,,
 54405,55179,3,owner,previous owner,,,,,,,
 54406,12,2,owner,current owner,,,1974 -,1974,,United States,20565
 54406,193,1,donor,donor,,,,,,,
@@ -301692,6 +301698,8 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 54406,707,2,donor,source,,,,,,United Kingdom - England,WC1A 1LN
 54406,2795,2,artist,artist after,,,,,,,
 54406,4739,1,artist,artist,,,,,,,
+54406,5423,4,artist,artist after,,,,,,,
+54406,5424,5,artist,artist after,,,,,,,
 54406,55179,3,owner,previous owner,,,,,,,
 54407,12,2,owner,current owner,,,1974 -,1974,,United States,20565
 54407,193,1,donor,donor,,,,,,,
@@ -301699,6 +301707,8 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 54407,707,2,donor,source,,,,,,United Kingdom - England,WC1A 1LN
 54407,2795,2,artist,artist after,,,,,,,
 54407,4739,1,artist,artist,,,,,,,
+54407,5423,4,artist,artist after,,,,,,,
+54407,5424,5,artist,artist after,,,,,,,
 54407,55179,3,owner,previous owner,,,,,,,
 54408,12,2,owner,current owner,,,1974 -,1974,,United States,20565
 54408,193,1,donor,donor,,,,,,,
@@ -301706,6 +301716,8 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 54408,707,2,donor,source,,,,,,United Kingdom - England,WC1A 1LN
 54408,2795,2,artist,artist after,,,,,,,
 54408,4739,1,artist,artist,,,,,,,
+54408,5423,4,artist,artist after,,,,,,,
+54408,5424,5,artist,artist after,,,,,,,
 54408,55179,3,owner,previous owner,,,,,,,
 54409,12,2,owner,current owner,,,1974 -,1974,,United States,20565
 54409,193,1,donor,donor,,,,,,,
@@ -301713,6 +301725,8 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 54409,707,2,donor,source,,,,,,United Kingdom - England,WC1A 1LN
 54409,2795,2,artist,artist after,,,,,,,
 54409,4739,1,artist,artist,,,,,,,
+54409,5423,4,artist,artist after,,,,,,,
+54409,5424,5,artist,artist after,,,,,,,
 54409,55179,3,owner,previous owner,,,,,,,
 54410,12,2,owner,current owner,,,1974 -,1974,,United States,20565
 54410,193,1,donor,donor,,,,,,,
@@ -301720,6 +301734,8 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 54410,707,2,donor,source,,,,,,United Kingdom - England,WC1A 1LN
 54410,2795,2,artist,artist after,,,,,,,
 54410,4739,1,artist,artist,,,,,,,
+54410,5423,4,artist,artist after,,,,,,,
+54410,5424,5,artist,artist after,,,,,,,
 54410,55179,3,owner,previous owner,,,,,,,
 54411,12,2,owner,current owner,,,1974 -,1974,,United States,20565
 54411,193,1,donor,donor,,,,,,,
@@ -301727,6 +301743,8 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 54411,707,2,donor,source,,,,,,United Kingdom - England,WC1A 1LN
 54411,2795,2,artist,artist after,,,,,,,
 54411,4739,1,artist,artist,,,,,,,
+54411,5423,4,artist,artist after,,,,,,,
+54411,5424,5,artist,artist after,,,,,,,
 54411,55179,3,owner,previous owner,,,,,,,
 54412,12,2,owner,current owner,,,1974 -,1974,,United States,20565
 54412,193,1,donor,donor,,,,,,,
@@ -301734,6 +301752,8 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 54412,707,2,donor,source,,,,,,United Kingdom - England,WC1A 1LN
 54412,2795,2,artist,artist after,,,,,,,
 54412,4739,1,artist,artist,,,,,,,
+54412,5423,4,artist,artist after,,,,,,,
+54412,5424,5,artist,artist after,,,,,,,
 54412,55179,3,owner,previous owner,,,,,,,
 54413,12,2,owner,current owner,,,1974 -,1974,,United States,20565
 54413,193,1,donor,donor,,,,,,,
@@ -301741,6 +301761,8 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 54413,707,2,donor,source,,,,,,United Kingdom - England,WC1A 1LN
 54413,2795,2,artist,artist after,,,,,,,
 54413,4739,1,artist,artist,,,,,,,
+54413,5423,4,artist,artist after,,,,,,,
+54413,5424,5,artist,artist after,,,,,,,
 54413,55179,3,owner,previous owner,,,,,,,
 54414,12,2,owner,current owner,,,1974 -,1974,,United States,20565
 54414,193,1,donor,donor,,,,,,,
@@ -301748,6 +301770,8 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 54414,707,2,donor,source,,,,,,United Kingdom - England,WC1A 1LN
 54414,2795,2,artist,artist after,,,,,,,
 54414,4739,1,artist,artist,,,,,,,
+54414,5423,4,artist,artist after,,,,,,,
+54414,5424,5,artist,artist after,,,,,,,
 54414,55179,3,owner,previous owner,,,,,,,
 54415,12,2,owner,current owner,,,1974 -,1974,,United States,20565
 54415,193,1,donor,donor,,,,,,,
@@ -301755,6 +301779,8 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 54415,707,2,donor,source,,,,,,United Kingdom - England,WC1A 1LN
 54415,2795,2,artist,artist after,,,,,,,
 54415,4739,1,artist,artist,,,,,,,
+54415,5423,4,artist,artist after,,,,,,,
+54415,5424,5,artist,artist after,,,,,,,
 54415,55179,3,owner,previous owner,,,,,,,
 54416,12,2,owner,current owner,,,1974 -,1974,,United States,20565
 54416,193,1,donor,donor,,,,,,,
@@ -301762,6 +301788,8 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 54416,707,2,donor,source,,,,,,United Kingdom - England,WC1A 1LN
 54416,2795,2,artist,artist after,,,,,,,
 54416,4739,1,artist,artist,,,,,,,
+54416,5423,4,artist,artist after,,,,,,,
+54416,5424,5,artist,artist after,,,,,,,
 54416,55179,3,owner,previous owner,,,,,,,
 54417,12,2,owner,current owner,,,1974 -,1974,,United States,20565
 54417,193,1,donor,donor,,,,,,,
@@ -301769,6 +301797,8 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 54417,707,2,donor,source,,,,,,United Kingdom - England,WC1A 1LN
 54417,2795,2,artist,artist after,,,,,,,
 54417,4739,1,artist,artist,,,,,,,
+54417,5423,4,artist,artist after,,,,,,,
+54417,5424,5,artist,artist after,,,,,,,
 54417,55179,3,owner,previous owner,,,,,,,
 54418,12,2,owner,current owner,,,1974 -,1974,,United States,20565
 54418,193,1,donor,donor,,,,,,,
@@ -301776,6 +301806,8 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 54418,707,2,donor,source,,,,,,United Kingdom - England,WC1A 1LN
 54418,2795,2,artist,artist after,,,,,,,
 54418,4739,1,artist,artist,,,,,,,
+54418,5423,4,artist,artist after,,,,,,,
+54418,5424,5,artist,artist after,,,,,,,
 54418,55179,3,owner,previous owner,,,,,,,
 54419,12,2,owner,current owner,,,1974 -,1974,,United States,20565
 54419,193,1,donor,donor,,,,,,,
@@ -301783,6 +301815,8 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 54419,707,2,donor,source,,,,,,United Kingdom - England,WC1A 1LN
 54419,2795,2,artist,artist after,,,,,,,
 54419,4739,1,artist,artist,,,,,,,
+54419,5423,4,artist,artist after,,,,,,,
+54419,5424,5,artist,artist after,,,,,,,
 54419,55179,3,owner,previous owner,,,,,,,
 54420,12,2,owner,current owner,,,1974 -,1974,,United States,20565
 54420,193,1,donor,donor,,,,,,,
@@ -301790,6 +301824,8 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 54420,707,2,donor,source,,,,,,United Kingdom - England,WC1A 1LN
 54420,2795,2,artist,artist after,,,,,,,
 54420,4739,1,artist,artist,,,,,,,
+54420,5423,4,artist,artist after,,,,,,,
+54420,5424,5,artist,artist after,,,,,,,
 54420,55179,3,owner,previous owner,,,,,,,
 54421,12,2,owner,current owner,,,1974 -,1974,,United States,20565
 54421,193,1,donor,donor,,,,,,,
@@ -301797,6 +301833,8 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 54421,707,2,donor,source,,,,,,United Kingdom - England,WC1A 1LN
 54421,2795,2,artist,artist after,,,,,,,
 54421,4739,1,artist,artist,,,,,,,
+54421,5423,4,artist,artist after,,,,,,,
+54421,5424,5,artist,artist after,,,,,,,
 54421,55179,3,owner,previous owner,,,,,,,
 54422,12,2,owner,current owner,,,1974 -,1974,,United States,20565
 54422,193,1,donor,donor,,,,,,,
@@ -301804,6 +301842,8 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 54422,707,2,donor,source,,,,,,United Kingdom - England,WC1A 1LN
 54422,2795,2,artist,artist after,,,,,,,
 54422,4739,1,artist,artist,,,,,,,
+54422,5423,4,artist,artist after,,,,,,,
+54422,5424,5,artist,artist after,,,,,,,
 54422,55179,3,owner,previous owner,,,,,,,
 54423,12,2,owner,current owner,,,1974 -,1974,,United States,20565
 54423,193,1,donor,donor,,,,,,,
@@ -301811,6 +301851,8 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 54423,707,2,donor,source,,,,,,United Kingdom - England,WC1A 1LN
 54423,2795,2,artist,artist after,,,,,,,
 54423,4739,1,artist,artist,,,,,,,
+54423,5423,4,artist,artist after,,,,,,,
+54423,5424,5,artist,artist after,,,,,,,
 54423,55179,3,owner,previous owner,,,,,,,
 54424,12,2,owner,current owner,,,1974 -,1974,,United States,20565
 54424,193,1,donor,donor,,,,,,,
@@ -301818,6 +301860,8 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 54424,707,2,donor,source,,,,,,United Kingdom - England,WC1A 1LN
 54424,2795,2,artist,artist after,,,,,,,
 54424,4739,1,artist,artist,,,,,,,
+54424,5423,4,artist,artist after,,,,,,,
+54424,5424,5,artist,artist after,,,,,,,
 54424,55179,3,owner,previous owner,,,,,,,
 54425,12,2,owner,current owner,,,1974 -,1974,,United States,20565
 54425,193,1,donor,donor,,,,,,,
@@ -301825,6 +301869,8 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 54425,707,2,donor,source,,,,,,United Kingdom - England,WC1A 1LN
 54425,2795,2,artist,artist after,,,,,,,
 54425,4739,1,artist,artist,,,,,,,
+54425,5423,4,artist,artist after,,,,,,,
+54425,5424,5,artist,artist after,,,,,,,
 54425,55179,3,owner,previous owner,,,,,,,
 54426,12,2,owner,current owner,,,1974 -,1974,,United States,20565
 54426,193,1,donor,donor,,,,,,,
@@ -301832,6 +301878,8 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 54426,707,2,donor,source,,,,,,United Kingdom - England,WC1A 1LN
 54426,2795,2,artist,artist after,,,,,,,
 54426,4739,1,artist,artist,,,,,,,
+54426,5423,4,artist,artist after,,,,,,,
+54426,5424,5,artist,artist after,,,,,,,
 54426,55179,3,owner,previous owner,,,,,,,
 54427,12,2,owner,current owner,,,1974 -,1974,,United States,20565
 54427,193,1,donor,donor,,,,,,,
@@ -301839,6 +301887,8 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 54427,707,2,donor,source,,,,,,United Kingdom - England,WC1A 1LN
 54427,2795,2,artist,artist after,,,,,,,
 54427,4739,1,artist,artist,,,,,,,
+54427,5423,4,artist,artist after,,,,,,,
+54427,5424,5,artist,artist after,,,,,,,
 54427,55179,3,owner,previous owner,,,,,,,
 54428,12,2,owner,current owner,,,1974 -,1974,,United States,20565
 54428,193,1,donor,donor,,,,,,,
@@ -301846,6 +301896,8 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 54428,707,2,donor,source,,,,,,United Kingdom - England,WC1A 1LN
 54428,2795,2,artist,artist after,,,,,,,
 54428,4739,1,artist,artist,,,,,,,
+54428,5423,4,artist,artist after,,,,,,,
+54428,5424,5,artist,artist after,,,,,,,
 54428,55179,3,owner,previous owner,,,,,,,
 54429,12,2,owner,current owner,,,1974 -,1974,,United States,20565
 54429,193,1,donor,donor,,,,,,,
@@ -301853,6 +301905,8 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 54429,707,2,donor,source,,,,,,United Kingdom - England,WC1A 1LN
 54429,2795,2,artist,artist after,,,,,,,
 54429,4739,1,artist,artist,,,,,,,
+54429,5423,4,artist,artist after,,,,,,,
+54429,5424,5,artist,artist after,,,,,,,
 54429,55179,3,owner,previous owner,,,,,,,
 54430,12,2,owner,current owner,,,1974 -,1974,,United States,20565
 54430,193,1,donor,donor,,,,,,,
@@ -301860,6 +301914,8 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 54430,707,2,donor,source,,,,,,United Kingdom - England,WC1A 1LN
 54430,2795,2,artist,artist after,,,,,,,
 54430,4739,1,artist,artist,,,,,,,
+54430,5423,4,artist,artist after,,,,,,,
+54430,5424,5,artist,artist after,,,,,,,
 54430,55179,3,owner,previous owner,,,,,,,
 54431,12,2,owner,current owner,,,1974 -,1974,,United States,20565
 54431,193,1,donor,donor,,,,,,,
@@ -301867,6 +301923,8 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 54431,707,2,donor,source,,,,,,United Kingdom - England,WC1A 1LN
 54431,2795,2,artist,artist after,,,,,,,
 54431,4739,1,artist,artist,,,,,,,
+54431,5423,4,artist,artist after,,,,,,,
+54431,5424,5,artist,artist after,,,,,,,
 54431,55179,3,owner,previous owner,,,,,,,
 54432,12,2,owner,current owner,,,1974 -,1974,,United States,20565
 54432,193,1,donor,donor,,,,,,,
@@ -301874,6 +301932,8 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 54432,707,2,donor,source,,,,,,United Kingdom - England,WC1A 1LN
 54432,2795,2,artist,artist after,,,,,,,
 54432,4739,1,artist,artist,,,,,,,
+54432,5423,4,artist,artist after,,,,,,,
+54432,5424,5,artist,artist after,,,,,,,
 54432,55179,3,owner,previous owner,,,,,,,
 54433,12,2,owner,current owner,,,1974 -,1974,,United States,20565
 54433,193,1,donor,donor,,,,,,,
@@ -301881,6 +301941,8 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 54433,707,2,donor,source,,,,,,United Kingdom - England,WC1A 1LN
 54433,2795,2,artist,artist after,,,,,,,
 54433,4739,1,artist,artist,,,,,,,
+54433,5423,4,artist,artist after,,,,,,,
+54433,5424,5,artist,artist after,,,,,,,
 54433,55179,3,owner,previous owner,,,,,,,
 54434,12,2,owner,current owner,,,1974 -,1974,,United States,20565
 54434,193,1,donor,donor,,,,,,,
@@ -301888,6 +301950,8 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 54434,707,2,donor,source,,,,,,United Kingdom - England,WC1A 1LN
 54434,2795,2,artist,artist after,,,,,,,
 54434,4739,1,artist,artist,,,,,,,
+54434,5423,4,artist,artist after,,,,,,,
+54434,5424,5,artist,artist after,,,,,,,
 54434,55179,3,owner,previous owner,,,,,,,
 54435,12,2,owner,current owner,,,1974 -,1974,,United States,20565
 54435,193,1,donor,donor,,,,,,,
@@ -331222,12 +331286,13 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 59718,2718,1,owner,previous owner,,", Philadelphia, PA",- 1980,,1980,,
 59718,2718,2,donor,source,,,,,,,
 59718,8346,1,artist,artist,,,,,,,
-59719,12,2,owner,current owner,,,1980 -,1980,,United States,20565
+59719,12,3,owner,current owner,,,1980 -,1980,,United States,20565
 59719,2718,1,donor,donor,,,,,,,
-59719,2718,1,owner,previous owner,,", Philadelphia, PA",- 1980,,1980,,
 59719,2718,2,donor,source,,,,,,,
+59719,2718,2,owner,previous owner,,", Philadelphia, PA",- 1980,,1980,,
 59719,8346,1,artist,artist,,,,,,,
 59719,8350,2,artist,artist,or,,,,,,
+59719,14451,1,owner,previous owner,,,,,,,
 59720,12,2,owner,current owner,,,1980 -,1980,,United States,20565
 59720,2718,1,donor,donor,,,,,,,
 59720,2718,1,owner,previous owner,,", Philadelphia, PA",- 1980,,1980,,
@@ -850120,6 +850185,41 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 234384,51028,1,artist,artist,,,,,,,
 234384,51512,1,donor,source,,,,,,,
 234384,51512,1,owner,previous owner,,,,,,,
+234386,12,2,owner,current owner,,,,,,,
+234386,441,2,donor,donor,,,,,,,
+234386,54843,1,artist,artist,,,,,,,
+234386,54844,1,donor,source,,,,,,,
+234386,54844,1,owner,previous owner,,,,,,,
+234387,12,2,owner,current owner,,,,,,,
+234387,441,2,donor,donor,,,,,,,
+234387,54843,1,artist,artist,,,,,,,
+234387,54844,1,donor,source,,,,,,,
+234387,54844,1,owner,previous owner,,,,,,,
+234388,12,2,owner,current owner,,,,,,,
+234388,441,2,donor,donor,,,,,,,
+234388,54844,1,donor,source,,,,,,,
+234388,54844,1,owner,previous owner,,,,,,,
+234388,54845,1,artist,artist,,,,,,,
+234389,12,2,owner,current owner,,,,,,,
+234389,441,2,donor,donor,,,,,,,
+234389,54843,1,artist,artist,,,,,,,
+234389,54844,1,donor,source,,,,,,,
+234389,54844,1,owner,previous owner,,,,,,,
+234393,12,2,owner,current owner,,,,,,,
+234393,441,2,donor,donor,,,,,,,
+234393,52403,1,artist,artist,,,,,,,
+234393,54849,1,donor,source,,,,,,,
+234393,54849,1,owner,previous owner,,,,,,,
+234394,12,2,owner,current owner,,,,,,,
+234394,31613,2,donor,donor,,,,,,,
+234394,37176,1,donor,source,,,,,,,
+234394,37176,1,owner,previous owner,,,,,,,
+234394,53290,1,artist,artist,,,,,,,
+234395,12,2,owner,current owner,,,,,,,
+234395,31613,2,donor,donor,,,,,,,
+234395,37176,1,donor,source,,,,,,,
+234395,37176,1,owner,previous owner,,,,,,,
+234395,53290,1,artist,artist,,,,,,,
 234396,12,2,owner,current owner,,,,,,,
 234396,35269,2,donor,donor,,,,,,,
 234396,54850,1,artist,artist,,,,,,,
@@ -850140,11 +850240,36 @@ objectid,constituentid,displayorder,roletype,role,prefix,suffix,displaydate,begi
 234400,52352,1,artist,artist,,,,,,,
 234400,54037,1,donor,source,,,,,,,
 234400,54037,1,owner,previous owner,,,,,,,
+234402,12,2,owner,current owner,,,,,,,
+234402,35183,2,donor,donor,,,,,,,
+234402,52352,1,artist,artist,,,,,,,
+234402,54037,1,donor,source,,,,,,,
+234402,54037,1,owner,previous owner,,,,,,,
+234406,12,2,owner,current owner,,,,,,,
+234406,35183,2,donor,donor,,,,,,,
+234406,52352,1,artist,artist,,,,,,,
+234406,54037,1,donor,source,,,,,,,
+234406,54037,1,owner,previous owner,,,,,,,
 234407,12,2,owner,current owner,,,,,,,
 234407,35183,2,donor,donor,,,,,,,
 234407,52352,1,artist,artist,,,,,,,
 234407,54037,1,donor,source,,,,,,,
 234407,54037,1,owner,previous owner,,,,,,,
+234408,12,2,owner,current owner,,,,,,,
+234408,35183,2,donor,donor,,,,,,,
+234408,52352,1,artist,artist,,,,,,,
+234408,54037,1,donor,source,,,,,,,
+234408,54037,1,owner,previous owner,,,,,,,
+234410,12,2,owner,current owner,,,,,,,
+234410,441,2,donor,donor,,,,,,,
+234410,37176,1,donor,source,,,,,,,
+234410,37176,1,owner,previous owner,,,,,,,
+234410,50666,1,artist,artist,,,,,,,
+234411,12,2,owner,current owner,,,,,,,
+234411,23325,1,owner,previous owner,,,,,,,
+234411,31613,2,donor,donor,,,,,,,
+234411,42823,1,donor,source,,,,,,,
+234411,50021,1,artist,artist,,,,,,,
 234427,12,2,owner,current owner,,,,,,,
 234427,14034,2,donor,donor,,,,,,,
 234427,24355,3,donor,donor,,,,,,,
